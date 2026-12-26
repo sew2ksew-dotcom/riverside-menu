@@ -74,7 +74,7 @@ nav a:hover,nav a.on{background:var(--lime);color:#1d2b07}
 .hero{background:linear-gradient(160deg,#1d1007,#4a2a10 42%,#5f7a12 78%,#a6d61c 115%);background-size:230% 230%}
 .hero .k,.hero .am{color:#d8f79a}.open{border-color:var(--lime)}.open .dot{background:var(--lime)}
 .btn{background:var(--lime);color:#1d2b07}.btn.alt{border-color:var(--lime);color:#fff}
-.marquee{color:#d8f79a;border-top:2px solid var(--lime);border-bottom:2px solid var(--lime)}
+.marquee{color:#d8f79a;border-top:1px solid var(--lime);border-bottom:1px solid var(--lime);padding:4px 0;font-size:11px;letter-spacing:.12em;line-height:1.3}
 .sub{color:#6d9410}
 #story{max-width:none;margin:0;padding:56px 20px;background:linear-gradient(155deg,#241407,#4a2a10 48%,#49660d 82%,#a6d61c 130%);background-size:220% 220%;animation:flow 16s ease infinite;color:#fff6e8;position:relative;overflow:hidden}
 #story>*{max-width:900px;margin-left:auto;margin-right:auto;position:relative;z-index:2}
@@ -98,6 +98,25 @@ nav a:hover,nav a.on{background:var(--lime);color:#1d2b07}
 .hero{padding-top:42px}.hero .logo{width:min(320px,76vw);height:auto;border-radius:20px;box-shadow:0 14px 44px rgba(0,0,0,.55);border:2px solid rgba(232,201,138,.55);margin:14px auto 4px;display:block}
 /* Hero CTA buttons smaller (match approved bottom bar) */
 .hero .btn{padding:8px 16px;font-size:14px;margin:10px 4px 0;min-height:40px;line-height:1.2}
+/* Visit Us maps button smaller/slicker, still noticeable */
+.visit .btn{padding:8px 16px;font-size:14px;margin:8px 0 0;min-height:40px;line-height:1.2}
+/* Compact top nav: one tight line */
+nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:2px;padding:5px 6px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav a{font-size:12px;padding:4px 8px;white-space:nowrap;flex:none}
+@media(min-width:760px){nav{justify-content:center}}
+/* Compact Meet the Owner */
+#story{padding:30px 18px}#story h2{font-size:clamp(22px,4.5vw,30px);margin:4px 0 8px}
+#story p{font-size:15.5px;line-height:1.45;margin:8px auto}
+#story .quote{font-size:clamp(17px,3.5vw,21px);padding:9px 14px;margin:14px auto}
+#story .stats{gap:8px;margin:14px auto;grid-template-columns:repeat(auto-fit,minmax(105px,1fr))}
+#story .stat{padding:11px 8px;border-radius:12px}#story .stat b{font-size:25px}#story .stat span{font-size:11.5px}
+#story .note{padding:10px 13px;font-size:13.5px;line-height:1.4}
+/* Compact Visit Us */
+#visit{padding:26px 14px}.visit{padding:18px;border-radius:18px}
+.visit h2{font-size:clamp(21px,4.5vw,28px);margin:3px 0 5px}
+.visit p{margin:5px 0;font-size:14.5px;line-height:1.4}
+.visit .sub{font-size:11px;letter-spacing:2px}
+.visit iframe{height:190px !important}
 /* Amharic toggle disabled 2026-12-26 pending translation fixes — code kept below */
 #langBtn{display:none !important;background:var(--lime);color:#1d2b07;border:0;border-radius:999px;font-family:sans-serif;font-weight:bold;font-size:14px;padding:6px 14px;cursor:pointer;min-height:32px}
 #langBtn:hover{filter:brightness(1.08)}
@@ -110,7 +129,7 @@ nav a:hover,nav a.on{background:var(--lime);color:#1d2b07}
 <p data-i18n="heroP">Traditional jebena coffee, layered macchiato, fresh spris juices and Ethiopian food — made fresh, served like home.</p>
 <div class="open"><span class="dot"></span><span id="openText">Open daily 8:00 AM – 9:00 PM</span></div><br>
 <a class="btn" href="#menu" data-i18n="seeMenu">See Menu</a><a class="btn alt" href="tel:+251945450793" data-i18n="callNum">Call 0945 450 793</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=8.9928557,38.7781833" target="_blank" rel="noopener" data-i18n="directions">📍 Get Directions</a></header>
-<div class="marquee"><div data-i18n="marquee">JEBENA CEREMONY ✦ MACCHIATO ✦ SPRIS JUICE ✦ TIBS ✦ FIRFIR ✦ FRESH BREAKFAST ✦ BOLE ROAD ✦ OPEN DAILY 8–9 ✦ JEBENA CEREMONY ✦ MACCHIATO ✦ SPRIS JUICE ✦ TIBS ✦ FIRFIR ✦ FRESH BREAKFAST ✦ BOLE ROAD ✦ OPEN DAILY 8–9 ✦&nbsp;</div></div>
+<div class="marquee"><div data-i18n="marquee">COFFEE CEREMONY 🔥 MACCHIATO 🔥 SPRIS JUICE 🔥 TIBS 🔥 FIRFIR 🔥 FRESH BREAKFAST 🔥 BOLE ROAD 🔥 OPEN DAILY 8–9 🔥 COFFEE CEREMONY 🔥 MACCHIATO 🔥 SPRIS JUICE 🔥 TIBS 🔥 FIRFIR 🔥 FRESH BREAKFAST 🔥 BOLE ROAD 🔥 OPEN DAILY 8–9 🔥&nbsp;</div></div>
 
 <section class="story reveal" id="story"><div class="sub" data-i18n="meetOwner">Meet the Owner</div>
 <h2 data-i18n="ownerH">She worked 20 years in America. Then she came home to build her dream.</h2>
@@ -127,7 +146,7 @@ nav a:hover,nav a.on{background:var(--lime);color:#1d2b07}
 
 <section class="reveal" id="stories"><div class="sub" data-i18n="storiesSub">Coffee Stories</div><h2 data-i18n="storiesH">From our counter</h2>
 <div class="grid">
-<div class="card"><div class="ic">☕</div><h3 data-i18n="card1H">The jebena ceremony</h3><p data-i18n="card1P">Beans roasted, ground, brewed in the jebena and poured in a long thin stream over frankincense smoke. Roasted, ground and brewed fresh — coffee the slow, shared way.</p></div>
+<div class="card"><div class="ic">☕</div><h3 data-i18n="card1H">The coffee ceremony</h3><p data-i18n="card1P">Beans roasted, ground, brewed in the jebena and poured in a long thin stream over frankincense smoke. Roasted, ground and brewed fresh — coffee the slow, shared way.</p></div>
 <div class="card"><div class="ic">🥛</div><h3 data-i18n="card2H">Macchiato, layer by layer</h3><p data-i18n="card2P">Espresso, steamed milk, foam — poured slow so the layers show in the glass. Ask for it the Riverside way.</p></div>
 <div class="card"><div class="ic">🍹</div><h3 data-i18n="card3H">Spris &amp; fresh juice</h3><p data-i18n="card3P">Layered fresh juices, poured one fruit at a time. Bright, cold, and made when you order.</p></div>
 </div></section>
@@ -160,7 +179,7 @@ nav a:hover,nav a.on{background:var(--lime);color:#1d2b07}
 <h2 data-i18n="visitH">Bole Road, Wereda 17</h2>
 <p data-i18n="visitP">Addis Ababa, Ethiopia · Open every day 8:00 AM – 9:00 PM</p>
 <p><span data-i18n="callLabel">Call:</span> <a href="tel:+251945450793">0945 450 793</a> · <a href="tel:+251980740767">0980 740 767</a></p>
-<p><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=8.9928557,38.7781833" target="_blank" rel="noopener" data-i18n="mapsBtn">📍 Open in Google Maps — Directions</a></p><div style="border-radius:16px;overflow:hidden;margin:14px 0;border:2px solid rgba(216,247,154,.5)"><iframe title="Map to Riverside Coffee House, Bole Road Wereda 17" src="https://www.google.com/maps?q=8.9928557,38.7781833&z=17&output=embed" width="100%" height="320" style="border:0;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div><p>
+<p><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=8.9928557,38.7781833" target="_blank" rel="noopener" data-i18n="mapsBtn">📍 Open in Google Maps — Directions</a></p><div style="border-radius:16px;overflow:hidden;margin:8px 0;border:1px solid rgba(216,247,154,.5)"><iframe title="Map to Riverside Coffee House, Bole Road Wereda 17" src="https://www.google.com/maps?q=8.9928557,38.7781833&z=17&output=embed" width="100%" height="190" style="border:0;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div><p>
 <a href="https://facebook.com/RiversideCoffeeHouseAddis">Facebook</a> ·
 <a href="https://www.instagram.com/riverside.coffee.addis/">Instagram</a></p>
 </div></section>
