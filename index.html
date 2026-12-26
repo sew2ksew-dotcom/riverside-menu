@@ -141,6 +141,32 @@ nav a{font-size:12px;padding:4px 8px;white-space:nowrap;flex:none}
 .fold-head b{font-size:clamp(16px,4vw,21px);line-height:1.1}
 .fold-head .chev{font-size:20px}
 .fold-body-inner{padding:16px 2px 4px}
+
+/* Compact inside roll-downs (Bobby 2026-12-26): opened cards/menu smaller, prices readable */
+.fold-body-inner{padding:10px 2px 2px}
+.fold .sub{font-size:10.5px;letter-spacing:2px}
+.fold h2{font-size:clamp(20px,4.5vw,27px);margin:2px 0 6px;line-height:1.15}
+.fold p{font-size:14.5px;line-height:1.45;margin:6px 0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:8px}
+.card{border-radius:13px;padding:12px}
+.card .ic{font-size:22px;line-height:1.1}
+.card h3{font-size:15px;line-height:1.2;margin:5px 0 4px}
+.card p{font-size:13px;line-height:1.4;margin:0}
+.tabs{gap:6px;margin:10px 0 4px}
+.tab{padding:6px 12px;font-size:13px}
+#search{padding:10px 14px;font-size:15px;margin:8px 0 2px}
+.cat{border-radius:13px;margin:7px 0}
+.cat h3{padding:11px 14px;font-size:16px;margin:0;line-height:1.2}
+.cat h3 small,.item small{font-size:11.5px}
+.cat h3 .chev{font-size:16px}
+.cat .items{padding:0 14px}
+.cat.open .items{padding-bottom:8px}
+.item{padding:6px 0;font-size:14px;gap:10px;line-height:1.35}
+.item b{font-size:14px}
+.note{padding:10px 13px;font-size:13.5px;line-height:1.45}
+#history h3{margin-top:16px !important;font-size:17px}
+#roastBox{font-size:14px !important}
+#factBox{margin-top:10px !important}
 </style></head><body>
 <nav><a href="#story" data-i18n="navStory">Our Story</a><a href="#stories" data-i18n="navStories">Coffee Stories</a><a href="#history" data-i18n="navHistory">History &amp; Facts</a><a href="#menu" data-i18n="navMenu">Menu</a><a href="#visit" data-i18n="navVisit">Visit Us</a><button id="langBtn" type="button" hidden aria-hidden="true" tabindex="-1" aria-label="Switch language / ቋንቋ ቀይር">አማርኛ</button></nav>
 <header class="hero"><canvas id="steam"></canvas>
